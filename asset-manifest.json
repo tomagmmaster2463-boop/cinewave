@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cinewave/static/css/main.3982bb5f.css",
+    "main.js": "/cinewave/static/js/main.49608191.js",
+    "index.html": "/cinewave/index.html",
+    "main.3982bb5f.css.map": "/cinewave/static/css/main.3982bb5f.css.map",
+    "main.49608191.js.map": "/cinewave/static/js/main.49608191.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3982bb5f.css",
+    "static/js/main.49608191.js"
+  ]
+}
